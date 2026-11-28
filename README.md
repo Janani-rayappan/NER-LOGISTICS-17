@@ -47,7 +47,7 @@ Polar expeditions run in remote, harsh conditions where managing people, cargo a
 Working prototype (TRL 3). Next steps: demo video, presentation, and full project documentation.
 
 ## Documents
-- Project report: coming soon (will be added to this repository)
+- [Project Report (PDF)](NER-LOGISTICS-17-Report.pdf)
 
 ## Team Technova
 KPR Institute of Engineering and Technology
