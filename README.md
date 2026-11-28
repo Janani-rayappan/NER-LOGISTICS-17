@@ -28,7 +28,6 @@ Polar expeditions run in remote, harsh conditions where managing people, cargo a
 - Trip planner
 - Incident reporting
 - Offline support using a service worker
-- (Add or remove based on what your app really does)
 
 ## Tech Stack
 - HTML, CSS, JavaScript
